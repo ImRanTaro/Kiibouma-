@@ -1,2 +1,1 @@
-# Kiibouma-
-I'm cool as hell
+𝑚𝑦 𝑤𝑖𝑓𝑒 𝑖𝑠 𝑎𝑤𝑒𝑠𝑜𝑚𝑒 𝑎𝑠 ℎ𝑒𝑙𝑙!! ♥︎
